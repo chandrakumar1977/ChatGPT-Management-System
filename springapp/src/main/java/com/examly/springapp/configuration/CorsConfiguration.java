@@ -19,6 +19,3 @@ public class CorsConfiguration implements WebMvcConfigurer {
 
     }
 }
-// https://8081-ddaafeadaccddcacbeacdbbfecbffbbdeeecceea.premiumproject.examly.io/
-
-
